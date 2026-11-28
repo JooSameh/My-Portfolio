@@ -3,6 +3,21 @@ import { motion } from 'motion/react';
 import { useState } from 'react';
 import { CertificateModal, CertificateData } from './CertificateModal';
 
+interface VerifyLink {
+  label: string;
+  url: string;
+}
+
+interface RawCertificate {
+  id: string;
+  title: string;
+  issuer: string;
+  category: string;
+  color: string;
+  defaultUrl: string;
+  verifyLinks?: VerifyLink[];
+}
+
 export function Certifications() {
   const [selectedCertId, setSelectedCertId] = useState<string | null>(null);
 
@@ -24,7 +39,7 @@ export function Certifications() {
     return saved;
   });
 
-  const rawCertificates = [
+  const rawCertificates: RawCertificate[] = [
     {
       id: "cert-12",
       title: "Ethical Hacker",
@@ -32,7 +47,9 @@ export function Certifications() {
       category: "Cybersecurity",
       color: "#00F5FF",
       defaultUrl: "/assets/aistudio/1794924520136_5395519f.jpeg",
-      credlyUrl: "https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80"
+      verifyLinks: [
+        { label: "Credly", url: "https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80" }
+      ]
     },
     {
       id: "cert-13",
@@ -41,7 +58,9 @@ export function Certifications() {
       category: "Networking",
       color: "#00F5FF",
       defaultUrl: "/assets/aistudio/1794923398893_fb0a9f2a.jpeg",
-      credlyUrl: "https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037"
+      verifyLinks: [
+        { label: "Credly", url: "https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037" }
+      ]
     },
     {
       id: "cert-14",
@@ -50,7 +69,10 @@ export function Certifications() {
       category: "Cybersecurity",
       color: "#39FF14",
       defaultUrl: "/assets/aistudio/1789873405430_c1b4b886.jpeg",
-      credlyUrl: "https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153"
+      verifyLinks: [
+        { label: "Credly", url: "https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153" },
+        { label: "OPSWAT", url: "https://learn.opswatacademy.com/certificate/5Sog4llqtQ" }
+      ]
     },
     {
       id: "cert-15",
@@ -59,7 +81,10 @@ export function Certifications() {
       category: "Cybersecurity",
       color: "#39FF14",
       defaultUrl: "/assets/aistudio/introduction_to_cip_e4c53b31.png",
-      credlyUrl: "https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8"
+      verifyLinks: [
+        { label: "Credly", url: "https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8" },
+        { label: "OPSWAT", url: "https://learn.opswatacademy.com/certificate/wnhJvWU3YQ" }
+      ]
     },
     {
       id: "cert-16",
@@ -67,7 +92,10 @@ export function Certifications() {
       issuer: "Pathline",
       category: "Cybersecurity",
       color: "#FF073A",
-      defaultUrl: "/assets/aistudio/1795292621455_67dcdfec.png"
+      defaultUrl: "/assets/aistudio/1795292621455_67dcdfec.png",
+      verifyLinks: [
+        { label: "Pathline", url: "https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8" }
+      ]
     },
     {
       id: "cert-17",
@@ -349,28 +377,29 @@ export function Certifications() {
                     </p>
                   </div>
 
-                  <div className="pt-3 border-t border-[#00F5FF]/10 flex items-center justify-between gap-2">
+                  <div className="pt-3 border-t border-[#00F5FF]/10 flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-1.5 text-xs text-[#39FF14] fira-code">
                       <ShieldCheck size={14} />
-                      <span>Verified & Accredited</span>
+                      <span>Verified</span>
                     </div>
 
-                    <div className="flex items-center gap-3">
-                      {cert.credlyUrl && (
+                    <div className="flex flex-wrap items-center gap-2">
+                      {cert.verifyLinks?.map((link) => (
                         <a
-                          href={cert.credlyUrl}
+                          key={link.url}
+                          href={link.url}
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs fira-code glass border border-[#39FF14]/40 text-[#39FF14] hover:bg-[#39FF14]/15 transition-colors"
-                          title="Verify credential on Credly"
+                          className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-xs fira-code glass border border-[#39FF14]/40 text-[#39FF14] hover:bg-[#39FF14]/15 transition-colors"
+                          title={`Verify credential on ${link.label}`}
                         >
-                          <span>Credly</span>
-                          <ExternalLink size={12} />
+                          <span>{link.label}</span>
+                          <ExternalLink size={11} />
                         </a>
-                      )}
+                      ))}
 
-                      <div className="text-xs text-[#00F5FF] fira-code flex items-center gap-1 opacity-80 group-hover:opacity-100 transition-opacity">
+                      <div className="text-xs text-[#00F5FF] fira-code flex items-center gap-1 opacity-80 group-hover:opacity-100 transition-opacity ml-1">
                         <span>Details</span>
                         <span>→</span>
                       </div>
