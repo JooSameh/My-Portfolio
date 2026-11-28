@@ -1,5 +1,4 @@
 import { ExternalLink, Github, Shield, Network, Brain } from 'lucide-react';
-import { ImageWithFallback } from './ImageWithFallback';
 import { motion } from 'motion/react';
 
 export function Projects() {
@@ -73,33 +72,31 @@ export function Projects() {
               } flex flex-col lg:flex lg:items-stretch`}
             >
               {/* Project Image */}
-              <div className="lg:w-1/2 flex">
-                <div className="relative w-full min-h-[280px] lg:min-h-full flex-1 overflow-hidden [&>img]:w-full [&>img]:h-full [&>img]:object-cover">
-                  <ImageWithFallback
-                    src={project.image}
-                    alt={project.title}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover block"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#00F5FF]/20 to-transparent pointer-events-none"></div>
-                  <motion.div
-                    className="absolute top-4 left-4 z-10"
-                    whileHover={{ scale: 1.1, rotate: 360 }}
-                    transition={{ duration: 0.6 }}
-                  >
-                    <div className="w-10 h-10 glass-strong rounded-lg flex items-center justify-center">
-                      {project.icon}
-                    </div>
-                  </motion.div>
+              <div className="lg:w-1/2 relative min-h-[280px] overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover block"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#00F5FF]/20 to-transparent pointer-events-none"></div>
+                <motion.div
+                  className="absolute top-4 left-4 z-10"
+                  whileHover={{ scale: 1.1, rotate: 360 }}
+                  transition={{ duration: 0.6 }}
+                >
+                  <div className="w-10 h-10 glass-strong rounded-lg flex items-center justify-center">
+                    {project.icon}
+                  </div>
+                </motion.div>
 
-                  {/* Holographic scan effect */}
-                  <motion.div
-                    className="absolute inset-0 bg-gradient-to-b from-transparent via-[#00F5FF]/20 to-transparent h-16 pointer-events-none"
-                    animate={{ y: ['0%', '100%'] }}
-                    transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-                  />
-                </div>
+                {/* Holographic scan effect */}
+                <motion.div
+                  className="absolute inset-0 bg-gradient-to-b from-transparent via-[#00F5FF]/20 to-transparent h-16 pointer-events-none"
+                  animate={{ y: ['0%', '100%'] }}
+                  transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
+                />
               </div>
 
               {/* Project Content */}
