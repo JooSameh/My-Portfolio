@@ -18,10 +18,11 @@
 3. **Automated Network Recon & Vulnerability Audit Engine:** Python and Scapy engine for automated packet sniffing, port mapping, banner grabbing, and CVE correlation.
 
 ## Verified Certifications
-- **Ethical Hacker** — Cisco Networking Academy (Verify: https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80)
-- **Networking Basics** — Cisco Networking Academy (Verify: https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037)
-- **OPSWAT Cybersecurity Fundamentals Associate (OCFA)** — OPSWAT (Verify: https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153)
-- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT (Verify: https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8)
+- **Ethical Hacker** — Cisco Networking Academy (Credly: https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80)
+- **Networking Basics** — Cisco Networking Academy (Credly: https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037)
+- **OPSWAT Cybersecurity Fundamentals Associate (OCFA)** — OPSWAT (Credly: https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153 | OPSWAT: https://learn.opswatacademy.com/certificate/5Sog4llqtQ)
+- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT (Credly: https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8 | OPSWAT: https://learn.opswatacademy.com/certificate/wnhJvWU3YQ)
+- **Cyber Security — Level 3 (Advanced)** — Pathline (Verify: https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8)
 
 ## Official Links
 - **Portfolio:** https://youssef-elgendy.vercel.app/
