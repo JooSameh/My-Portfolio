@@ -70,21 +70,21 @@ export function Projects() {
               whileHover={{ scale: 1.01 }}
               className={`glass-strong rounded-lg overflow-hidden border border-[#00F5FF]/20 hover:border-[#00F5FF]/40 transition-all duration-300 ${
                 index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
-              } flex flex-col lg:flex`}
+              } flex flex-col lg:flex lg:items-stretch`}
             >
               {/* Project Image */}
-              <div className="lg:w-1/2">
-                <div className="relative h-64 lg:h-full">
+              <div className="lg:w-1/2 flex">
+                <div className="relative w-full min-h-[280px] lg:min-h-full flex-1 overflow-hidden [&>img]:w-full [&>img]:h-full [&>img]:object-cover">
                   <ImageWithFallback
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover block"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#00F5FF]/20 to-transparent"></div>
+                  <div className="absolute inset-0 bg-gradient-to-r from-[#00F5FF]/20 to-transparent pointer-events-none"></div>
                   <motion.div
-                    className="absolute top-4 left-4"
+                    className="absolute top-4 left-4 z-10"
                     whileHover={{ scale: 1.1, rotate: 360 }}
                     transition={{ duration: 0.6 }}
                   >
@@ -95,7 +95,7 @@ export function Projects() {
 
                   {/* Holographic scan effect */}
                   <motion.div
-                    className="absolute inset-0 bg-gradient-to-b from-transparent via-[#00F5FF]/20 to-transparent h-16"
+                    className="absolute inset-0 bg-gradient-to-b from-transparent via-[#00F5FF]/20 to-transparent h-16 pointer-events-none"
                     animate={{ y: ['0%', '100%'] }}
                     transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                   />
