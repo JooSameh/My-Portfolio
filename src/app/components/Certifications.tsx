@@ -187,7 +187,7 @@ export function Certifications() {
     },
     {
       id: "cert-5",
-      title: "Professional Media Diploma - Broadcasting & Television (2020)",
+      title: "Professional Media Diploma - Broadcasting & Television (2024)",
       issuer: "Nile Media & Nile Today",
       category: "Media",
       color: "#B026FF",
@@ -219,7 +219,7 @@ export function Certifications() {
     },
     {
       id: "cert-9",
-      title: "Professional Media Diploma - Broadcasting & Television (2022)",
+      title: "Professional Media Diploma - Broadcasting & Television (2023)",
       issuer: "Nile Media & Nile Today",
       category: "Media",
       color: "#B026FF",
