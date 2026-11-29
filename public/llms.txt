@@ -1,32 +1,28 @@
 # Youssef Sameh EL-Gendy — Cybersecurity Instructor & AI Developer
 
-> Portfolio of Youssef Sameh EL-Gendy, Ministry of Youth & Sports certified Cybersecurity Instructor, Penetration Tester, and AI Developer based in Egypt.
+> Portfolio of Youssef Sameh EL-Gendy, Ministry of Youth & Sports certified Cybersecurity Instructor, Penetration Tester, and AI Developer based in Egypt. Trained 45+ students across 36+ hands-on cybersecurity training hours, 2nd Dan Karate Black Belt & Keynote Speaker, specializing in Penetration Testing, Vulnerability Assessment (VAPT), Network Security, and Local Arabic AI Assistants.
 
-## Key Highlights
-- Trained 45+ students across 36+ hands-on cybersecurity training hours.
-- 2nd Dan Karate Black Belt & Keynote Speaker.
-- Specializes in Penetration Testing, Vulnerability Assessment (VAPT), Network Security, and Local Arabic AI Assistants.
-
-## Technical Skills
+**Technical Skills:**
 - **Offensive Security & Pentesting:** Nmap, Metasploit, Burp Suite, OWASP Top 10, Vulnerability Research, Social Engineering, Kali Linux, WebSploit.
 - **Networking & Infrastructure:** TCP/IP, IPv4 Addressing, Packet Sniffing, Scapy, Cisco Packet Tracer, Critical Infrastructure Protection (CIP).
 - **AI & Development:** Python, Qwen 2.5 LLM, Ollama, Whisper, TTS, Gradio, React, TypeScript.
 
-## Featured Projects
-1. **Arabic AI Chatbot & Voice Assistant - Qwen 2.5:** Local voice-activated Arabic assistant built with Python, Gradio, Qwen 2.5, Ollama, Whisper, and TTS.
-2. **Academic Web Portal Vulnerability Assessment:** Full-scope security audit identifying SQL injection, XSS, and authentication bypass flaws with remediation reporting.
-3. **Automated Network Recon & Vulnerability Audit Engine:** Python and Scapy engine for automated packet sniffing, port mapping, banner grabbing, and CVE correlation.
+## Portfolio Sections
+- [Home & Overview](https://youssef-elgendy.vercel.app/): Main portfolio overview, career highlights, and training metrics.
+- [Projects & Security Audits](https://youssef-elgendy.vercel.app/#projects): Arabic AI Chatbot & Voice Assistant (Qwen 2.5), Academic Web Portal Vulnerability Assessment, and Automated Network Recon & Vulnerability Audit Engine.
+- [Certifications & Credentials](https://youssef-elgendy.vercel.app/#certifications): Verified credentials in offensive security, critical infrastructure protection, networking, and Mini MBA diplomas.
+- [Contact & Security Policy](https://youssef-elgendy.vercel.app/.well-known/security.txt): Official responsible disclosure contact (youssefs.sec@gmail.com).
 
 ## Verified Certifications
-- **Ethical Hacker** — Cisco Networking Academy (Credly: https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80)
-- **Networking Basics** — Cisco Networking Academy (Credly: https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037)
-- **OPSWAT Cybersecurity Fundamentals Associate (OCFA)** — OPSWAT (Credly: https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153 | OPSWAT: https://learn.opswatacademy.com/certificate/5Sog4llqtQ)
-- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT (Credly: https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8 | OPSWAT: https://learn.opswatacademy.com/certificate/wnhJvWU3YQ)
-- **Cyber Security — Level 3 (Advanced)** — Pathline (Verify: https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8)
+- [Ethical Hacker — Cisco Networking Academy](https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80): Verified offensive security and ethical hacking credential on Credly.
+- [Networking Basics — Cisco Networking Academy](https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037): Verified networking fundamentals credential on Credly.
+- [OPSWAT Cybersecurity Fundamentals Associate (OCFA) — Credly](https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153): Verified cybersecurity fundamentals credential on Credly.
+- [OPSWAT Cybersecurity Fundamentals Associate (OCFA) — OPSWAT Academy](https://learn.opswatacademy.com/certificate/5Sog4llqtQ): Official certificate verification on OPSWAT Academy.
+- [Introduction to Critical Infrastructure Protection (ICIP) — Credly](https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8): Verified critical infrastructure protection credential on Credly.
+- [Introduction to Critical Infrastructure Protection (ICIP) — OPSWAT Academy](https://learn.opswatacademy.com/certificate/wnhJvWU3YQ): Official certificate verification on OPSWAT Academy.
+- [Cyber Security Level 3 (Advanced) — Pathline](https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8): Official advanced cybersecurity certificate verification.
 
-## Official Links
-- **Portfolio:** https://youssef-elgendy.vercel.app/
-- **GitHub:** https://github.com/JooSameh
-- **LinkedIn:** https://www.linkedin.com/in/youssef-el-gendy-1b6b95369
-- **Credly Wallet:** https://www.credly.com/users/youssef-elgendy-offensive
-- **Contact Email:** youssefs.sec@gmail.com
+## Official Profiles
+- [GitHub Profile](https://github.com/JooSameh): Source code repositories and security tooling projects.
+- [LinkedIn Profile](https://www.linkedin.com/in/youssef-el-gendy-1b6b95369): Professional experience, training milestones, and network.
+- [Credly Wallet](https://www.credly.com/users/youssef-elgendy-offensive): Full digital badge wallet for verified cybersecurity credentials.
