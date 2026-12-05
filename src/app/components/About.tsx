@@ -33,9 +33,8 @@ export function About() {
           <p className="text-gray-300 text-lg leading-relaxed text-center">
             A <span className="neon-text-blue">Cybersecurity Specialist and Technical Instructor</span> with a focus on offensive security and AI development. 
             Recognized for training <span className="neon-text-green">45+ students</span> in national initiatives under the Ministry of Youth & Sports. 
-            Proven Technical Team Lead experienced in managing development cohorts and AI-driven interfaces. 
-            A <span className="neon-text-blue">2nd Dan Karate Captain</span> at Cairo Sports Club, combining high-level discipline with a track record 
-            in public speaking and independent security research.
+            Combining a 4th-year Accounting foundation with <span className="neon-text-blue">business logic analysis</span> to identify complex application vulnerabilities, 
+            alongside proven leadership as a Technical Team Lead and <span className="neon-text-blue">2nd Dan Karate Captain</span> at Cairo Sports Club.
           </p>
         </motion.div>
 
