@@ -9,9 +9,9 @@ export function Skills() {
       color: '#00F5FF',
       skills: [
         'Penetration Testing & VAPT',
+        'Ethical Hacking, Red Teaming & Social Engineering',
         'Web Application Security',
         'SQL Injection & XSS',
-        'Red Teaming & Social Engineering',
         'Vulnerability Research & Auditing',
         'Nmap & Metasploit Framework',
         'Network Reconnaissance',
