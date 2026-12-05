@@ -34,13 +34,13 @@ export function Experience() {
       icon: Trophy
     },
     {
-      title: "Guest Lecturer (Upcoming)",
+      title: "Cyber Security Lecturer",
       organization: "Elite Academy | iSchool",
-      period: "Scheduled 2026",
+      period: "July 2025 – Present",
       location: "Cairo, Egypt",
       type: "Education",
       achievements: [
-        "Contracted to deliver specialized modules on AI-driven security",
+        "Delivering specialized modules on AI-driven security concepts",
         "Teaching Python automation for youth cybersecurity programs",
         "Developing hands-on curriculum integrating AI and security concepts",
         "Mentoring next generation of security professionals"
