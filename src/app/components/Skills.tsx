@@ -1,4 +1,4 @@
-import { Code, Shield, Server, Terminal, Brain, Users } from 'lucide-react';
+import { Code, Shield, Server, Briefcase, Brain, Users } from 'lucide-react';
 import { motion } from 'motion/react';
 
 export function Skills() {
@@ -6,37 +6,80 @@ export function Skills() {
     {
       title: "Offensive Security",
       icon: <Shield className="text-[#00F5FF]" size={24} />,
-      skills: ["Penetration Testing", "Nmap", "Metasploit Framework", "Vulnerability Research", "Network Reconnaissance", "Security Auditing"],
+      skills: [
+        "Penetration Testing & VAPT",
+        "Web Application Security",
+        "SQL Injection & XSS",
+        "Red Teaming & Social Engineering",
+        "Vulnerability Research & Auditing",
+        "Nmap & Metasploit Framework",
+        "Network Reconnaissance"
+      ],
       color: '#00F5FF'
     },
     {
       title: "AI & Development",
       icon: <Brain className="text-[#39FF14]" size={24} />,
-      skills: ["Python", "Gradio", "LLM API Integration", "Qwen 2.5", "Full-Stack Web Development", "AI Automation"],
+      skills: [
+        "Python (Programming Language)",
+        "Full-Stack Web Development",
+        "LLM API Integration (Qwen 2.5)",
+        "Gradio & AI Automation",
+        "SQLite (Secure DB)",
+        "Hardware & Software Troubleshooting"
+      ],
       color: '#39FF14'
     },
     {
       title: "Systems & Infrastructure",
       icon: <Server className="text-[#B026FF]" size={24} />,
-      skills: ["OS Security", "File System Migration (NTFS/FAT32)", "Hardware Troubleshooting", "Linux Administration", "Windows Server"],
+      skills: [
+        "Critical Infrastructure Protection (CIP)",
+        "Operational Technology (OT) Security",
+        "IPv4 Addressing & Protocols Standards",
+        "Application Layer & Wireless Access",
+        "OS Security & Linux Administration",
+        "Windows Server & NTFS/FAT32"
+      ],
       color: '#B026FF'
     },
     {
-      title: "Software & Tools",
+      title: "Security Tools & Analysis",
       icon: <Code className="text-[#FF073A]" size={24} />,
-      skills: ["Scapy (Packet Analysis)", "SQLite (Secure DB)", "XSS Mitigation Tools", "Burp Suite", "Professional Scriptwriting"],
+      skills: [
+        "Burp Suite",
+        "Scapy (Packet Sniffing & Analysis)",
+        "Vulnerability Scanning & Reporting",
+        "XSS Mitigation Tools",
+        "Exploiting Networks & Applications",
+        "Microsoft Office Suite"
+      ],
       color: '#FF073A'
     },
     {
-      title: "Leadership & Training",
+      title: "Leadership & Communication",
       icon: <Users className="text-[#FFFF00]" size={24} />,
-      skills: ["Technical Team Leadership", "Public Speaking", "Conference Organizing", "Student Mentoring", "Curriculum Development"],
+      skills: [
+        "Technical Team Leadership",
+        "Public Speaking & Student Mentoring",
+        "Curriculum Development",
+        "PR & Conference Organizing",
+        "Broadcasting & Journalism",
+        "Professional Scriptwriting"
+      ],
       color: '#FFFF00'
     },
     {
-      title: "Media & Communication",
-      icon: <Terminal className="text-[#FF6B35]" size={24} />,
-      skills: ["PR & Conference Organizing", "Broadcasting", "Journalism", "Marketing", "Professional Writing"],
+      title: "Accounting & Business",
+      icon: <Briefcase className="text-[#FF6B35]" size={24} />,
+      skills: [
+        "Financial Accounting & Finance",
+        "Financial & Business Analysis",
+        "Data Analysis & Risk Assessment",
+        "Digital Marketing & Sales Management",
+        "Supply Chain & Logistics Management",
+        "Human Resources (HR)"
+      ],
       color: '#FF6B35'
     }
   ];
@@ -80,7 +123,7 @@ export function Skills() {
           </h2>
           <div className="w-20 h-1 bg-[#00F5FF] mx-auto mb-6 neon-blue"></div>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            A comprehensive skillset covering offensive security, AI development, and technical instruction
+            A comprehensive skillset covering offensive security, AI development, technical instruction, and financial analysis
           </p>
         </motion.div>
 
@@ -122,7 +165,7 @@ export function Skills() {
                     className="flex items-center group"
                   >
                     <motion.div
-                      className="w-2 h-2 rounded-full mr-3"
+                      className="w-2 h-2 rounded-full mr-3 flex-shrink-0"
                       style={{ backgroundColor: category.color }}
                       whileHover={{ scale: 1.5 }}
                     />
