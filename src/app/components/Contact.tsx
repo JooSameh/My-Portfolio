@@ -94,7 +94,7 @@ export function Contact() {
           </h2>
           <div className="w-20 h-1 bg-[#00F5FF] mx-auto mb-6 neon-blue"></div>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Ready to discuss cybersecurity training, AI development projects, or collaboration opportunities? 
+            Ready to discuss penetration testing, VAPT, cybersecurity training, or AI development projects?
             I'd love to hear from you!
           </p>
         </motion.div>
