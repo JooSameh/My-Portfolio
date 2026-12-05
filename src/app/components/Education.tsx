@@ -2,18 +2,18 @@ import { GraduationCap, Calendar, Award, BookOpen, Shield, Brain, Globe } from '
 import { motion } from 'motion/react';
 
 export function Education() {
-  const mediaTraining = [
-    "Broadcasting & Television Presentation",
-    "Investigative Journalism & Reporting",
-    "Strategic Public Relations & Media Protocols",
-    "Digital Marketing & Audience Engagement",
-    "Professional Scriptwriting & Content Architecture"
+  const accountingCoursework = [
+    "Financial Accounting & Auditing",
+    "Cost & Managerial Accounting",
+    "Financial Systems & Risk Analysis",
+    "Corporate Governance & Compliance",
+    "Business Logic & Quantitative Methods"
   ];
 
   const academicFocus = [
     {
-      title: "Information Systems & Tech Management",
-      description: "Bridging enterprise administration with modern cybersecurity governance and risk management.",
+      title: "Financial Systems & Risk Management",
+      description: "Bridging core accounting principles with modern cybersecurity governance, auditing, and threat risk analysis.",
       icon: Shield,
       color: "#00F5FF"
     },
@@ -25,7 +25,7 @@ export function Education() {
     },
     {
       title: "Executive Communication & Leadership",
-      description: "Combining academic business strategy with public speaking, media diplomacy, and team leadership.",
+      description: "Combining academic business strategy with public speaking, technical instruction, and team leadership.",
       icon: Globe,
       color: "#B026FF"
     }
@@ -52,7 +52,7 @@ export function Education() {
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-stretch">
-          {/* University Degree & Media Coursework */}
+          {/* University Degree & Accounting Coursework */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -71,8 +71,8 @@ export function Education() {
                     <GraduationCap className="text-[#00F5FF]" size={28} />
                   </motion.div>
                   <div>
-                    <h3 className="text-xl text-white orbitron">Bachelor of Science</h3>
-                    <p className="text-[#00F5FF] fira-code text-sm">Business Administration</p>
+                    <h3 className="text-xl text-white orbitron">Bachelor of Business Administration</h3>
+                    <p className="text-[#00F5FF] fira-code text-sm">Major: Accounting</p>
                   </div>
                 </div>
 
@@ -83,17 +83,17 @@ export function Education() {
                   </div>
                   <div className="flex items-center text-gray-300 text-sm fira-code">
                     <Calendar size={16} className="mr-3 text-[#39FF14]" />
-                    <span>2024 – 2027 (Expected)</span>
+                    <span>Sep 2023 – Jun 2027 (Expected)</span>
                   </div>
                   <div className="flex items-center text-gray-300 text-sm fira-code">
                     <Award size={16} className="mr-3 text-[#B026FF]" />
-                    <span>3rd Year Undergraduate (Arabic Section)</span>
+                    <span>4th Year Undergraduate (Grade: Very Good)</span>
                   </div>
                 </div>
 
-                <h4 className="text-lg text-white mb-4 orbitron">Media & Communication Coursework</h4>
+                <h4 className="text-lg text-white mb-4 orbitron">Core Accounting & Risk Coursework</h4>
                 <div className="space-y-2.5">
-                  {mediaTraining.map((course, index) => (
+                  {accountingCoursework.map((course, index) => (
                     <motion.div
                       key={index}
                       initial={{ opacity: 0, x: -10 }}
