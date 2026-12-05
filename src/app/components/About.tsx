@@ -99,16 +99,14 @@ export function About() {
           className="flex justify-center"
         >
           <motion.a
-            href="https://www.linkedin.com/in/youssef-el-gendy-1b6b95369"
-            target="_blank"
-            rel="noopener"
-            referrerPolicy="strict-origin-when-cross-origin"
+            href="/Youssef-ElGendy-CV.pdf"
+            download="Youssef-ElGendy-CV.pdf"
             className="glass-strong px-8 py-4 rounded-full orbitron border border-[#00F5FF]/40 text-[#00F5FF] hover:bg-[#00F5FF]/20 hover:neon-blue transition-all duration-300 flex items-center gap-3 cursor-pointer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             <Download size={20} />
-            <span>Connect on LinkedIn</span>
+            <span>Download CV</span>
           </motion.a>
         </motion.div>
       </div>
