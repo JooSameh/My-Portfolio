@@ -23,13 +23,12 @@ export function Skills() {
       color: '#00F5FF',
       skills: [
         'Penetration Testing',
-        'Vulnerability Assessment and Penetration Testing (VAPT)',
+        'VAPT (Vulnerability & Pentesting)',
         'Ethical Hacking',
         'Cybersecurity',
         'Red Teaming',
         'Web Application Security',
-        'XSS',
-        'SQL Injection',
+        'SQL Injection & XSS',
       ],
     },
     {
@@ -44,12 +43,11 @@ export function Skills() {
         'Vulnerability Assessment',
         'Vulnerability Scanning',
         'Vulnerability Research',
-        'Pentesting Tools',
-        'Reporting',
+        'Pentesting Tools & Reporting',
       ],
     },
     {
-      title: 'Networking, OT & IoT',
+      title: 'Networking & Protocols',
       group: 'networking' as FilterGroup,
       icon: <Server className="text-[#B026FF]" size={24} />,
       color: '#B026FF',
@@ -61,22 +59,21 @@ export function Skills() {
         'IPv4 Addresses',
         'Application Layer Services',
         'IoT Security',
-        'Critical Infrastructure',
-        'Critical Infrastructure Protection',
-        'Operational Technology (OT) Security',
       ],
     },
     {
-      title: 'Development & Technical Tools',
+      title: 'OT, CIP & Technical Tools',
       group: 'dev' as FilterGroup,
       icon: <Brain className="text-[#39FF14]" size={24} />,
       color: '#39FF14',
       skills: [
+        'Critical Infrastructure Protection',
+        'Critical Infrastructure',
+        'Operational Technology (OT) Security',
         'Python (Programming Language)',
         'Full-Stack Development',
         'Troubleshooting',
-        'Data Analysis',
-        'Microsoft Office',
+        'Data Analysis & MS Office',
       ],
     },
     {
@@ -184,12 +181,14 @@ export function Skills() {
           })}
         </div>
 
-        {/* Cards Grid */}
+        {/* 3-Column Symmetric Cards Grid */}
         <div
           className={`grid gap-6 ${
             visibleCategories.length === 1
-              ? 'grid-cols-1 max-w-3xl mx-auto'
-              : 'md:grid-cols-2'
+              ? 'grid-cols-1 max-w-md mx-auto'
+              : visibleCategories.length === 2
+                ? 'md:grid-cols-2 max-w-4xl mx-auto'
+                : 'md:grid-cols-2 lg:grid-cols-3'
           }`}
         >
           {visibleCategories.map((category, index) => (
@@ -200,7 +199,7 @@ export function Skills() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.08 }}
               whileHover={{
-                scale: 1.01,
+                scale: 1.02,
                 boxShadow: `0 0 35px ${category.color}30`,
               }}
               className="glass-strong p-6 rounded-xl border transition-all duration-300 flex flex-col"
@@ -218,22 +217,28 @@ export function Skills() {
                 >
                   {category.icon}
                 </motion.div>
-                <h3 className="text-lg text-white orbitron">
+                <h3 className="text-lg text-white orbitron leading-snug">
                   {category.title}
                 </h3>
               </div>
 
-              <div className="flex flex-wrap gap-2">
+              <ul className="space-y-2.5 flex-1">
                 {category.skills.map((skill) => (
-                  <span
+                  <li
                     key={skill}
-                    className="px-3 py-1.5 rounded-lg text-xs sm:text-[13px] fira-code text-gray-200 bg-white/[0.04] hover:bg-white/[0.1] hover:text-white transition-all duration-200 border"
-                    style={{ borderColor: `${category.color}35` }}
+                    className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group"
                   >
-                    {skill}
-                  </span>
+                    <span
+                      className="w-2 h-2 rounded-full flex-shrink-0 group-hover:scale-150 transition-transform duration-300"
+                      style={{
+                        backgroundColor: category.color,
+                        boxShadow: `0 0 8px ${category.color}`,
+                      }}
+                    />
+                    <span className="fira-code text-sm">{skill}</span>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </motion.div>
           ))}
         </div>
