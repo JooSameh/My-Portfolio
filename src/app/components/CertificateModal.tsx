@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, Award, ShieldCheck, CheckCircle2, FileImage } from 'lucide-react';
+import { X, Award, ShieldCheck, CheckCircle2, FileImage, Sparkles } from 'lucide-react';
 
 export interface CertificateData {
   id: string;
@@ -10,6 +10,7 @@ export interface CertificateData {
   category: string;
   color: string;
   imageUrl: string;
+  skills?: string[];
 }
 
 interface CertificateModalProps {
@@ -115,13 +116,13 @@ export function CertificateModal({
             </motion.button>
           </div>
 
-          {/* Body / Certificate Image Viewer */}
-          <div className="relative flex-1 overflow-auto bg-[#070B14] p-4 sm:p-6 flex items-center justify-center min-h-[350px]">
+          {/* Body / Certificate Image Viewer + Verified Skills */}
+          <div className="relative flex-1 overflow-auto bg-[#070B14] p-4 sm:p-6 flex flex-col items-center justify-center min-h-[350px]">
             {/* Cyber Grid background */}
             <div className="absolute inset-0 cyber-grid opacity-10 pointer-events-none" />
 
             {!imageError ? (
-              <div className="relative w-full h-full flex flex-col items-center justify-center select-none">
+              <div className="relative w-full flex flex-col items-center justify-center select-none">
                 {/* Protected Image Container */}
                 <div className="relative inline-flex items-center justify-center max-w-full select-none overflow-hidden rounded-lg">
                   {/* Image Display */}
@@ -134,7 +135,7 @@ export function CertificateModal({
                     onLoad={() => setIsLoaded(true)}
                     onError={() => setImageError(true)}
                     className={`max-w-full object-contain rounded-lg border border-[#00F5FF]/20 shadow-2xl transition-all duration-300 pointer-events-none select-none ${
-                      isEnlarged ? 'max-h-[78vh] scale-100' : 'max-h-[58vh]'
+                      isEnlarged ? 'max-h-[78vh] scale-100' : 'max-h-[52vh]'
                     } ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
                   />
 
@@ -186,6 +187,31 @@ export function CertificateModal({
                 <div className="px-4 py-2 glass-strong rounded-xl border border-[#00F5FF]/30 text-xs fira-code text-[#00F5FF] flex items-center gap-2">
                   <FileImage size={15} />
                   <span>Official Accredited & Verified Credential</span>
+                </div>
+              </div>
+            )}
+
+            {/* Verified Skills Section inside Modal */}
+            {certificate.skills && certificate.skills.length > 0 && (
+              <div className="relative z-10 w-full max-w-3xl mt-5 pt-4 border-t border-white/10">
+                <div className="flex items-center gap-1.5 text-xs text-gray-400 fira-code mb-2.5">
+                  <Sparkles size={13} style={{ color: certificate.color }} />
+                  <span>Verified Skills & Competencies:</span>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {certificate.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="px-2.5 py-1 rounded-md text-xs fira-code border"
+                      style={{
+                        color: '#E2E8F0',
+                        borderColor: `${certificate.color}40`,
+                        backgroundColor: `${certificate.color}12`
+                      }}
+                    >
+                      {skill}
+                    </span>
+                  ))}
                 </div>
               </div>
             )}
