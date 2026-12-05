@@ -16,6 +16,7 @@ interface RawCertificate {
   color: string;
   defaultUrl: string;
   verifyLinks?: VerifyLink[];
+  skills?: string[];
 }
 
 export function Certifications() {
@@ -49,6 +50,18 @@ export function Certifications() {
       defaultUrl: "/assets/aistudio/1794924520136_5395519f.jpeg",
       verifyLinks: [
         { label: "Credly", url: "https://www.credly.com/badges/ce7f9fc8-01c8-4289-a1d9-21bbcc284c80" }
+      ],
+      skills: [
+        "Penetration Testing",
+        "Ethical Hacking",
+        "Vulnerability Assessment",
+        "Exploiting Applications",
+        "Exploiting Networks",
+        "IoT Security",
+        "Social Engineering",
+        "Vulnerability Scanning",
+        "Pentesting Tools",
+        "Reporting"
       ]
     },
     {
@@ -60,6 +73,14 @@ export function Certifications() {
       defaultUrl: "/assets/aistudio/1794923398893_fb0a9f2a.jpeg",
       verifyLinks: [
         { label: "Credly", url: "https://www.credly.com/badges/c310ccdf-3e4b-4ff0-b62f-e566116cf037" }
+      ],
+      skills: [
+        "Protocols Standards",
+        "IPv4 Addresses",
+        "Application Layer Services",
+        "Wireless Access",
+        "Network Types",
+        "Network Media"
       ]
     },
     {
@@ -72,6 +93,11 @@ export function Certifications() {
       verifyLinks: [
         { label: "Credly", url: "https://www.credly.com/badges/f00a1e36-9779-40bc-ae88-d61162735153" },
         { label: "OPSWAT", url: "https://learn.opswatacademy.com/certificate/5Sog4llqtQ" }
+      ],
+      skills: [
+        "Cybersecurity",
+        "Operational Technology (OT) Security",
+        "Ethical Hacking"
       ]
     },
     {
@@ -84,6 +110,10 @@ export function Certifications() {
       verifyLinks: [
         { label: "Credly", url: "https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8" },
         { label: "OPSWAT", url: "https://learn.opswatacademy.com/certificate/wnhJvWU3YQ" }
+      ],
+      skills: [
+        "Critical Infrastructure Protection",
+        "Critical Infrastructure"
       ]
     },
     {
@@ -95,6 +125,13 @@ export function Certifications() {
       defaultUrl: "/assets/aistudio/1795292621455_67dcdfec.png",
       verifyLinks: [
         { label: "Pathline", url: "https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8" }
+      ],
+      skills: [
+        "Vulnerability Assessment and Penetration Testing (VAPT)",
+        "Web Application Security",
+        "SQL Injection",
+        "XSS",
+        "Red Teaming"
       ]
     },
     {
@@ -251,7 +288,8 @@ export function Certifications() {
     issuer: selectedCert.issuer,
     category: selectedCert.category,
     color: selectedCert.color,
-    imageUrl: customImages[selectedCert.id] || selectedCert.defaultUrl
+    imageUrl: customImages[selectedCert.id] || selectedCert.defaultUrl,
+    skills: selectedCert.skills
   } : null;
 
   return (
