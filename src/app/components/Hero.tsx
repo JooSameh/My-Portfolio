@@ -1,37 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { 
   Shield, Code, Terminal, Lock, Zap, Eye, Cpu, Database, Binary, HardDrive
 } from 'lucide-react';
 import { m } from 'motion/react';
 
-const BINARY_CHARS = '01010011010001010100001101010101010100100100001101001001010101010100010101000101010101';
-
-const BINARY_COLUMNS = Array.from({ length: 25 }, (_, i) => ({
-  id: i,
-  left: `${i * 4 + 1}%`,
-  fontSize: `${(i % 3) * 3 + 9}px`,
-  color: i % 3 === 0 ? '#00F5FF' : i % 3 === 1 ? '#39FF14' : '#94A3B8',
-  duration: (i % 4) + 3.5,
-  delay: (i % 5) * 0.7,
-  chars: Array.from({ length: 18 }, (_, j) => ({
-    char: BINARY_CHARS[(i * 7 + j * 3) % BINARY_CHARS.length],
-    opacity: 1 - j * 0.05,
-  })),
-}));
-
-const FLOATING_SHAPES = [
-  { left: '12%', top: '18%', x: 8, duration: 9, delay: 0.2, rounded: true },
-  { left: '84%', top: '24%', x: -9, duration: 11, delay: 0.8, rounded: false },
-  { left: '28%', top: '76%', x: 6, duration: 10, delay: 1.4, rounded: true },
-  { left: '72%', top: '68%', x: -7, duration: 12, delay: 0.5, rounded: false },
-  { left: '48%', top: '14%', x: 9, duration: 8.5, delay: 1.1, rounded: true },
-  { left: '91%', top: '82%', x: -6, duration: 13, delay: 1.7, rounded: false },
-  { left: '8%', top: '56%', x: 7, duration: 9.5, delay: 0.4, rounded: false },
-  { left: '61%', top: '88%', x: -8, duration: 10.5, delay: 1.9, rounded: true },
-];
-
 export function Hero() {
-  const glowRef = useRef<HTMLDivElement>(null);
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [profileImage] = useState<string>(() => {
     try {
       const saved = localStorage.getItem('custom_profile_image');
@@ -49,27 +23,12 @@ export function Hero() {
   });
 
   useEffect(() => {
-    const hasFinePointer = window.matchMedia?.('(pointer: fine)').matches;
-    if (!hasFinePointer) return;
-
-    let rafId = 0;
     const handleMouseMove = (e: MouseEvent) => {
-      const x = e.clientX - 192;
-      const y = e.clientY - 192;
-      if (rafId) cancelAnimationFrame(rafId);
-      rafId = requestAnimationFrame(() => {
-        if (glowRef.current) {
-          glowRef.current.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-        }
-        rafId = 0;
-      });
+      setMousePosition({ x: e.clientX, y: e.clientY });
     };
 
-    window.addEventListener('mousemove', handleMouseMove, { passive: true });
-    return () => {
-      window.removeEventListener('mousemove', handleMouseMove);
-      if (rafId) cancelAnimationFrame(rafId);
-    };
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
   const scrollToAbout = () => {
@@ -78,6 +37,9 @@ export function Hero() {
       element.scrollIntoView({ behavior: 'smooth' });
     }
   };
+
+  // Pure binary stream
+  const binaryChars = '01010011010001010100001101010101010100100100001101001001010101010100010101000101010101';
 
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
@@ -89,40 +51,40 @@ export function Hero() {
         {/* Animated cyber grid */}
         <div className="absolute inset-0 cyber-grid opacity-20" />
         
-        {/* Interactive cursor glow (GPU-accelerated, zero re-renders) */}
+        {/* Interactive cursor glow */}
         <div 
-          ref={glowRef}
-          className="hidden md:block absolute top-0 left-0 w-96 h-96 rounded-full pointer-events-none transition-transform duration-300 ease-out will-change-transform"
+          className="absolute w-96 h-96 rounded-full pointer-events-none transition-all duration-300 ease-out"
           style={{
-            transform: 'translate3d(-400px, -400px, 0)',
+            left: mousePosition.x - 192,
+            top: mousePosition.y - 192,
             background: `radial-gradient(circle, rgba(0, 245, 255, 0.15) 0%, rgba(0, 245, 255, 0.05) 30%, transparent 70%)`,
           }}
         />
 
         {/* Binary Matrix Rain Effect - Cyberpunk Visual Aesthetics */}
         <div className="absolute inset-0 opacity-20 overflow-hidden pointer-events-none select-none">
-          {BINARY_COLUMNS.map((col) => (
+          {Array.from({ length: 25 }).map((_, i) => (
             <m.div
-              key={col.id}
+              key={i}
               className="absolute select-none fira-code pointer-events-none"
               style={{
-                left: col.left,
-                fontSize: col.fontSize,
-                color: col.color
+                left: `${(i * 4) + 1}%`,
+                fontSize: `${(i % 3) * 3 + 9}px`,
+                color: i % 3 === 0 ? '#00F5FF' : i % 3 === 1 ? '#39FF14' : '#94A3B8'
               }}
               animate={{
                 y: ['-10vh', '110vh'],
               }}
               transition={{
-                duration: col.duration,
+                duration: (i % 4) + 3.5,
                 repeat: Infinity,
-                delay: col.delay,
+                delay: (i % 5) * 0.7,
                 ease: "linear"
               }}
             >
-              {col.chars.map((item, j) => (
-                <div key={j} style={{ opacity: item.opacity }}>
-                  {item.char}
+              {Array.from({ length: 18 }).map((_, j) => (
+                <div key={j} style={{ opacity: 1 - (j * 0.05) }}>
+                  {binaryChars[(i * 7 + j * 3) % binaryChars.length]}
                 </div>
               ))}
             </m.div>
@@ -130,24 +92,24 @@ export function Hero() {
         </div>
 
         {/* Floating geometric shapes */}
-        {FLOATING_SHAPES.map((shape, i) => (
+        {Array.from({ length: 8 }).map((_, i) => (
           <m.div
             key={i}
-            className="absolute pointer-events-none"
+            className="absolute"
             style={{
-              left: shape.left,
-              top: shape.top,
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
             }}
             animate={{
               y: [0, -30, 0],
-              x: [0, shape.x, 0],
+              x: [0, Math.random() * 20 - 10, 0],
               rotate: [0, 360],
               scale: [1, 1.2, 1],
             }}
             transition={{
-              duration: shape.duration,
+              duration: Math.random() * 6 + 8,
               repeat: Infinity,
-              delay: shape.delay,
+              delay: Math.random() * 2,
               ease: "easeInOut"
             }}
           >
@@ -156,14 +118,14 @@ export function Hero() {
                 i % 3 === 0 ? 'bg-[#00F5FF]/20 border-[#00F5FF]/40' :
                 i % 3 === 1 ? 'bg-[#39FF14]/20 border-[#39FF14]/40' :
                 'bg-[#B026FF]/20 border-[#B026FF]/40'
-              } border ${shape.rounded ? 'rounded-full' : 'rounded-lg'} backdrop-blur-sm`}
+              } border ${Math.random() > 0.5 ? 'rounded-full' : 'rounded-lg'} backdrop-blur-sm`}
             />
           </m.div>
         ))}
 
         {/* Large glowing orbs */}
         <m.div
-          className="absolute w-[500px] h-[500px] rounded-full opacity-30 pointer-events-none"
+          className="absolute w-[500px] h-[500px] rounded-full opacity-30"
           style={{ 
             left: '5%', 
             top: '10%',
@@ -181,7 +143,7 @@ export function Hero() {
           }}
         />
         <m.div
-          className="absolute w-[400px] h-[400px] rounded-full opacity-20 pointer-events-none"
+          className="absolute w-[400px] h-[400px] rounded-full opacity-20"
           style={{ 
             right: '5%', 
             bottom: '10%',
