@@ -164,7 +164,7 @@ export function Contact() {
               <h4 className="text-white mb-4 orbitron">Follow Me</h4>
               <div className="flex space-x-4">
                 <motion.a
-                  href="https://www.linkedin.com/in/youssef-el-gendy-1b6b95369"
+                  href="https://www.linkedin.com/in/youssef-elgendy-offensive"
                   target="_blank"
                   rel="noopener"
                   referrerPolicy="strict-origin-when-cross-origin"
