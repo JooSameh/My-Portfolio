@@ -20,9 +20,9 @@
 - [OPSWAT Cybersecurity Fundamentals Associate (OCFA) — OPSWAT Academy](https://learn.opswatacademy.com/certificate/5Sog4llqtQ): Official certificate verification on OPSWAT Academy.
 - [Introduction to Critical Infrastructure Protection (ICIP) — Credly](https://www.credly.com/badges/917b32c1-77c5-4fb0-af54-680770de6bf8): Verified critical infrastructure protection credential on Credly.
 - [Introduction to Critical Infrastructure Protection (ICIP) — OPSWAT Academy](https://learn.opswatacademy.com/certificate/wnhJvWU3YQ): Official certificate verification on OPSWAT Academy.
-- [Cyber Security Level 3 (Advanced) — Pathline](https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8): Official advanced cybersecurity certificate verification.
+- [Cyber Security Level 3 (Advanced) — PathLine Training Academy](https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8): Official advanced cybersecurity certificate verification.
 
 ## Official Profiles
 - [GitHub Profile](https://github.com/JooSameh): Source code repositories and security tooling projects.
-- [LinkedIn Profile](https://www.linkedin.com/in/youssef-el-gendy-1b6b95369): Professional experience, training milestones, and network.
+- [LinkedIn Profile](https://www.linkedin.com/in/youssef-elgendy-offensive): Professional experience, training milestones, and network.
 - [Credly Wallet](https://www.credly.com/users/youssef-elgendy-offensive): Full digital badge wallet for verified cybersecurity credentials.
