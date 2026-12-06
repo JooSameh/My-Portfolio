@@ -88,7 +88,7 @@ export function Header() {
                 <Mail size={16} className="text-[#00F5FF]" />
               </m.a>
               <m.a 
-                href="https://www.linkedin.com/in/youssef-el-gendy-1b6b95369" 
+                href="https://www.linkedin.com/in/youssef-elgendy-offensive" 
                 target="_blank"
                 rel="noopener"
                 referrerPolicy="strict-origin-when-cross-origin"
@@ -185,7 +185,7 @@ export function Header() {
                 <Mail size={18} className="text-[#00F5FF]" />
               </m.a>
               <m.a 
-                href="https://www.linkedin.com/in/youssef-el-gendy-1b6b95369" 
+                href="https://www.linkedin.com/in/youssef-elgendy-offensive" 
                 target="_blank"
                 rel="noopener"
                 referrerPolicy="strict-origin-when-cross-origin"
