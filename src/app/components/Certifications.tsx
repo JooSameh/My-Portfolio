@@ -124,7 +124,7 @@ export function Certifications() {
       color: "#FF073A",
       defaultUrl: "/assets/aistudio/1795292621455_67dcdfec.png",
       verifyLinks: [
-        { label: "PathLine Training Academy", url: "https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8" }
+        { label: "PathLine", url: "https://www.pathlineta.com/certificate/af283595-3cc1-457e-9bd7-b65a3567f2f8" }
       ],
       skills: [
         "Vulnerability Assessment and Penetration Testing (VAPT)",
