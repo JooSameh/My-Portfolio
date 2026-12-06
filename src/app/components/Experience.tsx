@@ -19,21 +19,6 @@ export function Experience() {
       icon: Shield
     },
     {
-      title: "Head Karate Instructor (2nd Dan)",
-      organization: "Cairo Sports Club",
-      period: "March 2025 – Present",
-      location: "Cairo, Egypt",
-      type: "Athletic Leadership",
-      achievements: [
-        "Directing athletic training for competitive teams",
-        "Fostering discipline and strategic leadership among athletes",
-        "Managing training programs for students of all skill levels",
-        "Implementing structured development pathways for competitive excellence"
-      ],
-      color: "#39FF14",
-      icon: Trophy
-    },
-    {
       title: "Cyber Security Lecturer",
       organization: "Elite Academy | iSchool",
       period: "July 2025 – Present",
@@ -47,6 +32,21 @@ export function Experience() {
       ],
       color: "#B026FF",
       icon: Code
+    },
+    {
+      title: "Head Karate Instructor (2nd Dan)",
+      organization: "Cairo Sports Club",
+      period: "March 2025 – Present",
+      location: "Cairo, Egypt",
+      type: "Athletic Leadership",
+      achievements: [
+        "Directing athletic training for competitive teams",
+        "Fostering discipline and strategic leadership among athletes",
+        "Managing training programs for students of all skill levels",
+        "Implementing structured development pathways for competitive excellence"
+      ],
+      color: "#39FF14",
+      icon: Trophy
     }
   ];
 
